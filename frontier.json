@@ -1,0 +1,12 @@
+{
+  "slug": "las-vegas-audit",
+  "nodeId": "las-vegas-audit",
+  "title": "Las Vegas spending audit",
+  "shortLabel": "Las Vegas audit",
+  "question": "Where does Las Vegas's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-las-vegas-audit",
+  "benchmarkToolsSha": null
+}
